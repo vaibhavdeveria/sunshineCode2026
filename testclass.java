@@ -31,11 +31,15 @@ public class testclass {
   }
   
   @DataProvider(name="dp")
-  public object[][] data()
+  public Object[][] data()
   {
-	  return object[][] {
+	  return new Object[][] {
 		  {
-	  }
+			  { "vaibhav"
+			  "02Krishna@"}
+		  }
+	  
+  }
 	  
   }
   
